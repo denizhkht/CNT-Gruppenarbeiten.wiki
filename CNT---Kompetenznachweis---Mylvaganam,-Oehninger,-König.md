@@ -53,12 +53,12 @@ Bitvise kann mit folgendem [Link](https://www.bitvise.com/download-area) herunte
 
 In diesem Projekt wurden unteranderem folgende Befehle verwendet.
 
-* echo (Wurde verwendet um Text in Datei umzuleiten)
+* echo (Text an Datei anzuhängen)
 * sudo (Superuser do)
 * apt install (Installation von Applikations Paketen)
 * systemctl "Service" restart (Neustart eines Services)
 * cd (gehe zu)
-* ls (Ordner Inhalt einzeigen)
+* ls (Ordner Inhalt anzeigen)
 
 ***
 # Kompetenzen B
