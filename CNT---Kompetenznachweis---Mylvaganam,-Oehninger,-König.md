@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 # Kompetenzen A
 
 ### A1
