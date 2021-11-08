@@ -48,7 +48,7 @@ Bitvise kann mit folgendem [Link](https://www.bitvise.com/download-area) herunte
 ### A4
 **Ich kann ein paar Linux Pakete aufzählen | Ich kann Linux Pakete installieren | Ich kann Linux Pakete suchen und installieren**
 
-In diesem Projekt wurden unteranderem folgende Befehle verwendet.
+In diesem Projekt wurden unteranderem folgende Pakete mit dem Befehl apt install installiert.
 
 * ZIP (Komprimierung)
 * Apache2 (Web Service)
