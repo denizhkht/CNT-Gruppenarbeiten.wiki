@@ -51,6 +51,15 @@ Bitvise kann mit folgendem [Link](https://www.bitvise.com/download-area) herunte
 ### A5
 **Ich kann ein paar Linux Befehle aufzählen | Ich kann ein paar Linux Befehle verwenden | Ich kann Linux Befehle einsetzen und deren Funktion erklären**
 
+In diesem Projekt wurden unteranderem folgende Befehle verwendet.
+
+* echo (Wurde verwendet um Text in Datei umzuleiten)
+* sudo (Superuser do)
+* apt install (Installation von Applikations Paketen)
+* systemctl "Service" restart (Neustart eines Services)
+* cd (gehe zu)
+* ls (Ordner Inhalt einzeigen)
+
 ***
 # Kompetenzen B
 
