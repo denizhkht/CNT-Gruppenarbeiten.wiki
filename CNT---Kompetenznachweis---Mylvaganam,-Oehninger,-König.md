@@ -16,8 +16,8 @@ Wir haben anhand der erhalten Informationen folgende Punkte realisiert.
 **Ich habe etwas von (SSH) Public/Private Keys gehört | Ich kann (SSH) Public/Private Key erklären | Ich kann selber (SSH) Public/Private Keys erstellen und einsetzen**
 
 Für die Verbindung zum MaaS haben wir Bitvise verwendet.
-
 Bitvise kann mit folgendem [Link](https://www.bitvise.com/download-area) heruntergeladen werden.
+Mit folgenden Screenshots wird aufgezeigt wie man mit Bitvise ein SSH Key Pair generieren kann und diese anschliessend im MaaS verwenden kann.
 
 ![](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/A2/2021-11-08_16h29_14.png)
 
