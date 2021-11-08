@@ -19,8 +19,8 @@ Bitvise kann mit folgendem [Link](https://www.bitvise.com/download-area) herunte
 
 ![](https://github.com/denizhkht/CNT-Gruppenarbeit_A-C/blob/main/Dokumentation_Screenshots/2021-11-08_16h29_14.png)
 ![](https://github.com/denizhkht/CNT-Gruppenarbeit_A-C/blob/main/Dokumentation_Screenshots/2021-11-08_16h15_29.png)
-![](https://github.com/denizhkht/CNT-Gruppenarbeit_A-C/blob/main/Dokumentation_Screenshots/2021-11-08_16h26_27.png)
 ![](https://github.com/denizhkht/CNT-Gruppenarbeit_A-C/blob/main/Dokumentation_Screenshots/2021-11-08_16h26_56.png)
+![](https://github.com/denizhkht/CNT-Gruppenarbeit_A-C/blob/main/Dokumentation_Screenshots/2021-11-08_16h26_27.png)
 ![](https://github.com/denizhkht/CNT-Gruppenarbeit_A-C/blob/main/Dokumentation_Screenshots/2021-11-08_16h27_12.png)
 ![](https://github.com/denizhkht/CNT-Gruppenarbeit_A-C/blob/main/Dokumentation_Screenshots/2021-11-08_16h27_22.png)
 ![](https://github.com/denizhkht/CNT-Gruppenarbeit_A-C/blob/main/Dokumentation_Screenshots/2021-11-08_16h27_39.png)
