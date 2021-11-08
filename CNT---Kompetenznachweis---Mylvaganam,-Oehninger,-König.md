@@ -13,6 +13,13 @@ Wir haben anhand der erhalten Informationen folgende Punkte realisiert.
 
 **A2: Ich habe etwas von (SSH) Public/Private Keys gehört | Ich kann (SSH) Public/Private Key erklären | Ich kann selber (SSH) Public/Private Keys erstellen und einsetzen**
 ![](https://github.com/denizhkht/CNT-Gruppenarbeit_A-C/blob/main/Dokumentation_Screenshots/2021-11-08_16h29_14.png)
+![](https://github.com/denizhkht/CNT-Gruppenarbeit_A-C/blob/main/Dokumentation_Screenshots/2021-11-08_16h15_29.png)
+![](https://github.com/denizhkht/CNT-Gruppenarbeit_A-C/blob/main/Dokumentation_Screenshots/2021-11-08_16h26_27.png)
+![](https://github.com/denizhkht/CNT-Gruppenarbeit_A-C/blob/main/Dokumentation_Screenshots/2021-11-08_16h26_56.png)
+![](https://github.com/denizhkht/CNT-Gruppenarbeit_A-C/blob/main/Dokumentation_Screenshots/2021-11-08_16h27_12.png)
+![](https://github.com/denizhkht/CNT-Gruppenarbeit_A-C/blob/main/Dokumentation_Screenshots/2021-11-08_16h27_22.png)
+![](https://github.com/denizhkht/CNT-Gruppenarbeit_A-C/blob/main/Dokumentation_Screenshots/2021-11-08_16h27_39.png)
+![](https://github.com/denizhkht/CNT-Gruppenarbeit_A-C/blob/main/Dokumentation_Screenshots/2021-11-08_16h28_04.png)
 
 **A3: Ich kann mich mit einer VM verbinden | Ich kann mich, mittels dem SSH Protokoll, mit einer VM verbinden | Ich kann einen SSH Key erstellen und diesen für die Verbindung zur VM verwenden**
 
