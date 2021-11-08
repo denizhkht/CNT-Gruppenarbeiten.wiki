@@ -15,7 +15,7 @@ Wir haben anhand der erhalten Informationen folgende Punkte realisiert.
 
 Für die Verbindung zum MaaS haben wir Bitvise verwendet.
 
-Mit folgendem Link kann [Bitvise](https://www.bitvise.com/download-area) heruntergeladen werden.
+Bitvise kann mit folgendem [Link](https://www.bitvise.com/download-area) heruntergeladen werden.
 
 ![](https://github.com/denizhkht/CNT-Gruppenarbeit_A-C/blob/main/Dokumentation_Screenshots/2021-11-08_16h29_14.png)
 ![](https://github.com/denizhkht/CNT-Gruppenarbeit_A-C/blob/main/Dokumentation_Screenshots/2021-11-08_16h15_29.png)
