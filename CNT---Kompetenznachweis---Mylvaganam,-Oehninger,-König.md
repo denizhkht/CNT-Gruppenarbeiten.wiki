@@ -48,6 +48,15 @@ Bitvise kann mit folgendem [Link](https://www.bitvise.com/download-area) herunte
 ### A4
 **Ich kann ein paar Linux Pakete aufzählen | Ich kann Linux Pakete installieren | Ich kann Linux Pakete suchen und installieren**
 
+In diesem Projekt wurden unteranderem folgende Befehle verwendet.
+
+* ZIP (Komprimierung)
+* Apache2 (Web Service)
+* Bind9 (DNS Service)
+* HAProxy (Proxy Service)
+
+Die Pakete kann man in Linux Foren, Google oder mit dem Befehl "apt search" finden.
+
 ### A5
 **Ich kann ein paar Linux Befehle aufzählen | Ich kann ein paar Linux Befehle verwenden | Ich kann Linux Befehle einsetzen und deren Funktion erklären**
 
