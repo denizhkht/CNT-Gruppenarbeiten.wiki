@@ -17,4 +17,4 @@
 **BG1: Ich kenne Infrastructure as Code | Ich kann Infrastructure as Code erklären | Ich kann Infrastructure as Code mit Beispielen erklären**
 
 
-**BG2: Ich kenne Produkte für Automatisierung | Ich kann VMs, anhand der Cloud-init Beispiele automatisiert aufsetzen | Ich kann VMs mit eigenen Cloud-init Scripten aufsetzen **
+**BG2: Ich kenne Produkte für Automatisierung | Ich kann VMs, anhand der Cloud-init Beispiele automatisiert aufsetzen | Ich kann VMs mit eigenen Cloud-init Scripten aufsetzen**
