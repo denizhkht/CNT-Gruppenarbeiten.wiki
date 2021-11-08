@@ -35,6 +35,13 @@ Bitvise kann mit folgendem [Link](https://www.bitvise.com/download-area) herunte
 
 **A3: Ich kann mich mit einer VM verbinden | Ich kann mich, mittels dem SSH Protokoll, mit einer VM verbinden | Ich kann einen SSH Key erstellen und diesen für die Verbindung zur VM verwenden**
 
+![](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/A3/2021-11-08_17h13_29.png)
+
+![](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/A3/2021-11-08_17h15_13.png)
+
+![](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/A3/2021-11-08_17h15_02.png)
+
+
 **A4: Ich kann ein paar Linux Pakete aufzählen | Ich kann Linux Pakete installieren | Ich kann Linux Pakete suchen und installieren**
 
 **A5: Ich kann ein paar Linux Befehle aufzählen | Ich kann ein paar Linux Befehle verwenden | Ich kann Linux Befehle einsetzen und deren Funktion erklären**
