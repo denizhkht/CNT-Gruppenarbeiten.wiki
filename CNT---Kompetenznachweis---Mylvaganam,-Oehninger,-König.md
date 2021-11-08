@@ -35,7 +35,8 @@ Bitvise kann mit folgendem [Link](https://www.bitvise.com/download-area) herunte
 
 ![](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/A2/2021-11-08_16h28_04.png)
 
-**A3: Ich kann mich mit einer VM verbinden | Ich kann mich, mittels dem SSH Protokoll, mit einer VM verbinden | Ich kann einen SSH Key erstellen und diesen für die Verbindung zur VM verwenden**
+### A3
+**Ich kann mich mit einer VM verbinden | Ich kann mich, mittels dem SSH Protokoll, mit einer VM verbinden | Ich kann einen SSH Key erstellen und diesen für die Verbindung zur VM verwenden**
 
 ![](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/A3/2021-11-08_17h13_29.png)
 
@@ -44,36 +45,46 @@ Bitvise kann mit folgendem [Link](https://www.bitvise.com/download-area) herunte
 ![](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/A3/2021-11-08_17h15_02.png)
 
 
-**A4: Ich kann ein paar Linux Pakete aufzählen | Ich kann Linux Pakete installieren | Ich kann Linux Pakete suchen und installieren**
+### A4
+**Ich kann ein paar Linux Pakete aufzählen | Ich kann Linux Pakete installieren | Ich kann Linux Pakete suchen und installieren**
 
-**A5: Ich kann ein paar Linux Befehle aufzählen | Ich kann ein paar Linux Befehle verwenden | Ich kann Linux Befehle einsetzen und deren Funktion erklären**
+### A5
+**Ich kann ein paar Linux Befehle aufzählen | Ich kann ein paar Linux Befehle verwenden | Ich kann Linux Befehle einsetzen und deren Funktion erklären**
 
 ***
 # Kompetenzen B
 
-**B1: Ich kenne Infrastructure as Code | Ich kann Infrastructure as Code erklären | Ich kann Infrastructure as Code mit Beispielen erklären**
+### B1
+**Ich kenne Infrastructure as Code | Ich kann Infrastructure as Code erklären | Ich kann Infrastructure as Code mit Beispielen erklären**
 
 
-**B2: Ich kenne Produkte für Automatisierung | Ich kann VMs, anhand der Cloud-init Beispiele automatisiert aufsetzen | Ich kann VMs mit eigenen Cloud-init Scripten aufsetzen**
+### B2
+**Ich kenne Produkte für Automatisierung | Ich kann VMs, anhand der Cloud-init Beispiele automatisiert aufsetzen | Ich kann VMs mit eigenen Cloud-init Scripten aufsetzen**
 
-**B3: Ich kenne Cloud-init | Ich kenne die wichtigsten Cloud-init Einträge und habe diese Dokumentiert | Ich habe Cloud-init mit Beispielen Dokumen**
+### B3
+**Ich kenne Cloud-init | Ich kenne die wichtigsten Cloud-init Einträge und habe diese Dokumentiert | Ich habe Cloud-init mit Beispielen Dokumen**
 
-**B4: Ich habe von der Markdown Language YAML gehört | Ich kann den Aufbau einer YAML Datei erklären | Ich kann eine valide YAML Datei erstellen, z.B. mit VSCode**
+### B4
+**Ich habe von der Markdown Language YAML gehört | Ich kann den Aufbau einer YAML Datei erklären | Ich kann eine valide YAML Datei erstellen, z.B. mit VSCode**
 
-**B5: Ich kenne Versionsverwaltungssysteme wie Git | Ich kann die Cloud-init Scripte in einem Git Repository ablegen | Ich kann die Cloud-init Scripte mit Dokumentation (z.B. als Markdown) in einem Git Repository ablegen**
+### B5
+**Ich kenne Versionsverwaltungssysteme wie Git | Ich kann die Cloud-init Scripte in einem Git Repository ablegen | Ich kann die Cloud-init Scripte mit Dokumentation (z.B. als Markdown) in einem Git Repository ablegen**
 
 
-**B6: Ich kenne Git Funktionen wie git clone | Ich kenne Git Funktionen zur Repository Pflege wie git pull, commit und push | Ich kann ein Git Repository mittels dem SSH Protokoll nachführen**
+### B6
+**Ich kenne Git Funktionen wie git clone | Ich kenne Git Funktionen zur Repository Pflege wie git pull, commit und push | Ich kann ein Git Repository mittels dem SSH Protokoll nachführen**
 
 ***
 # Kompetenzen C
 
-**C1: Ich kenne die Cloud Services | Ich kann die Cloud Services erklären | Ich kann die Cloud Services einsetzen**
+### C1
+**Ich kenne die Cloud Services | Ich kann die Cloud Services erklären | Ich kann die Cloud Services einsetzen**
 
+### C2
+**Ich kenne Cloud CLIs | Ich kann die Funktionsweise von Cloud CLI erklären und habe diese Dokumentiert | Ich kann Cloud CLI Tools einsetzen und habe diese mit Beispielen Dokumentiert**
 
-**C2: Ich kenne Cloud CLIs | Ich kann die Funktionsweise von Cloud CLI erklären und habe diese Dokumentiert | Ich kann Cloud CLI Tools einsetzen und habe diese mit Beispielen Dokumentiert**
+### C3
+**Ich kann mittels Lift und Shift Services in die Cloud verschieben, mit Dokumentation | Ich kann mittels Lift und Reshape Services in die Cloud verschieben, mit Dokumentation**
 
-
-**C3: Ich kann mittels Lift und Shift Services in die Cloud verschieben, mit Dokumentation | Ich kann mittels Lift und Reshape Services in die Cloud verschieben, mit Dokumentation**
-
-**C4: Ich kann VMs auf einer Cloud erstellen | Ich kann VMs auf mindestens 2 Cloud erstellen | Ich kann VMs auf mindestens 3 Cloud erstellen**
+### C4
+**Ich kann VMs auf einer Cloud erstellen | Ich kann VMs auf mindestens 2 Cloud erstellen | Ich kann VMs auf mindestens 3 Cloud erstellen**
