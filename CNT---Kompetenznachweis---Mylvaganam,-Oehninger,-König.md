@@ -117,12 +117,12 @@ Für unsere Webserver für das Projekt haben wir auf AWS eine Sicherheitsgruppe 
 
 Wir haben für dieses Projekt zwei Ubuntu Server 20.04 VMs mit dem folgenden Befehl erstellt:
 
-`aws ec2 run-instances --image-id ami-0a49b025fffbbdac6 --security-group-ids CNT --instance-type t2.micro --count 2 --user-data file://cloud-init.yml`
+`aws ec2 run-instances --image-id ami-0a49b025fffbbdac6 --security-group-ids CNT --instance-type t2.micro --count 2 --user-data file://website_cloud-init.yml`
 
-![AWS CLI VM creation](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/C2/AWS_CLI_VMcreation.png)
+![AWS CLI VM creation](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/C2/AWS_CLI_VMcreation_new.png)
 
-Virtuelle Machinen welche über den oben genannten Befehl erstellt wurden.
-![AWS VMs created over CLI](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/C2/AWS_instances_created_over_CLI.png)
+Virtuelle Machinen (EC2 Instanzen) welche über den oben genannten Befehl erstellt wurden.
+![AWS VMs created over CLI](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/C2/AWS_instances_created_over_CLI_new.png)
 ### C3
 **Ich kann mittels Lift und Shift Services in die Cloud verschieben, mit Dokumentation | Ich kann mittels Lift und Reshape Services in die Cloud verschieben, mit Dokumentation**
 
