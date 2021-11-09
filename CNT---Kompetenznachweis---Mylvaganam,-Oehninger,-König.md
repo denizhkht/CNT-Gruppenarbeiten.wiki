@@ -105,13 +105,23 @@ In diesem Projekt wurden die VMs in AWS und Azure über das Command Line Interfa
 
 **AWS:**
 
-Erstellen und modifikation von AWS Security Gruppen
+Für unsere Webserver für das Projekt haben wir auf AWS eine Sicherheitsgruppe erstellt und den Port 80 (http) und 22 (ssh) von aussen zugänglich gemacht. Dies wurde mit den folgenden Befehlen über das AWS CLI gemacht:
+
+`aws ec2 create-security-group --group-name CNT --description "Security Gruppe fuer Webseiten des CNT Projektes"`
+
+`aws ec2 authorize-security-group-ingress --group-name CNT --protocol tcp --port 22 --cidr 0.0.0.0/0`
+
+`aws ec2 authorize-security-group-ingress --group-name CNT --protocol tcp --port 80 --cidr 0.0.0.0/0`
+
 ![AWS CLI Security Group creation and modification](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/C2/AWS_CLI_Securitygroup.png)
 
-Erstellen einer Ubuntu VM auf AWS über das Command Line Interface
+Wir haben für dieses Projekt zwei Ubuntu Server 20.04 VMs mit dem folgenden Befehl erstellt:
+
+`aws ec2 run-instances --image-id ami-0a49b025fffbbdac6 --security-group-ids CNT --instance-type t2.micro --count 2 --user-data file://cloud-init.yml`
+
 ![AWS CLI VM creation](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/C2/AWS_CLI_VMcreation.png)
 
-VMs welche über AWS CLI erstellt wurden
+Virtuelle Machinen welche über den oben genannten Befehl erstellt wurden.
 ![AWS VMs created over CLI](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/C2/AWS_instances_created_over_CLI.png)
 ### C3
 **Ich kann mittels Lift und Shift Services in die Cloud verschieben, mit Dokumentation | Ich kann mittels Lift und Reshape Services in die Cloud verschieben, mit Dokumentation**
