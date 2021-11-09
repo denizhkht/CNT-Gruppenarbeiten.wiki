@@ -101,6 +101,18 @@ In diesem Projekt wurden unteranderem folgende Befehle verwendet.
 ### C2
 **Ich kenne Cloud CLIs | Ich kann die Funktionsweise von Cloud CLI erklären und habe diese Dokumentiert | Ich kann Cloud CLI Tools einsetzen und habe diese mit Beispielen Dokumentiert**
 
+In diesem Projekt wurden die VMs in AWS und Azure über das Command Line Interface (CLI) erstellt.
+
+**AWS:**
+
+Erstellen und modifikation von AWS Security Gruppen
+![AWS CLI Security Group creation and modification](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/C2/AWS_CLI_Securitygroup.png)
+
+Erstellen einer Ubuntu VM auf AWS über das Command Line Interface
+![AWS CLI VM creation](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/C2/AWS_CLI_VMcreation.png)
+
+VMs welche über AWS CLI erstellt wurden
+![AWS VMs created over CLI](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/C2/AWS_instances_created_over_CLI.png)
 ### C3
 **Ich kann mittels Lift und Shift Services in die Cloud verschieben, mit Dokumentation | Ich kann mittels Lift und Reshape Services in die Cloud verschieben, mit Dokumentation**
 
