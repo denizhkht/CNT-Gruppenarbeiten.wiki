@@ -138,7 +138,7 @@ Mit dem folgendem Befehl haben wir einen HAProxyserver und die dazugehörigen SS
 
 ![Azure CLI VM Erstellen](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/C2/Azure_CLI_VMcreation.png)
 
-Damit man auf den obenerstellten HAProxyserver von extern zugreiffen kann wurden noch die Ports 22 (ssh) und 80 (http) mit dem folgendem Befhel aufgemacht:
+Damit man auf den obenerstellten HAProxyserver von extern zugreifen kann wurden noch die Ports 22 (ssh) und 80 (http) mit dem folgendem Befehl aufgemacht:
 
 `az vm open-port --port 80 --port 22 --resource-group CNT --name HAProxy` 
 
