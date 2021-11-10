@@ -123,6 +123,28 @@ Wir haben für dieses Projekt zwei Ubuntu Server 20.04 VMs mit dem folgenden Bef
 
 Virtuelle Machinen (EC2 Instanzen) welche über den oben genannten Befehl erstellt wurden.
 ![AWS VMs created over CLI](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/C2/AWS_instances_created_over_CLI_new.png)
+
+**Azure:**
+
+Für unseren HAProxyserver für das Projekt haben wir auf Azure eine Resourcengruppe mit dem folgendem Befehl erstellt:
+
+`az group create --name CNT --location switzerlandnorth`
+
+![Azure CLI resource group creation](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/C2/Azure_CLI_Securitygroup.png)
+
+Mit dem folgendem Befehl haben wir einen HAProxyserver und die dazugehörigen SSH Keys erstellt.
+
+`az vm create --resource-group CNT --name HAProxy --image UbuntuLTS --size Standard_D2_v4 --location switzerlandnorth --generate-ssh-keys --custom-data haproxy_cloud-init.yml`
+
+![Azure CLI VM Erstellen](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/C2/Azure_CLI_VMcreation.png)
+
+Damit man auf den obenerstellten HAProxyserver von extern zugreiffen kann wurden noch die Ports 22 (ssh) und 80 (http) mit dem folgendem Befhel aufgemacht:
+
+`az vm open-port --port 80 --port 22 --resource-group CNT --name HAProxy` 
+
+HAProxyserver welcher über das Azure Command Line Interace  mit den oben gennanten Befehlen erstellt wurde.
+
+![Azure Virtuelle Machinen](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/C2/Azure_VM_created_over_CLI.png)   
 ### C3
 **Ich kann mittels Lift und Shift Services in die Cloud verschieben, mit Dokumentation | Ich kann mittels Lift und Reshape Services in die Cloud verschieben, mit Dokumentation**
 
