@@ -77,7 +77,7 @@ In diesem Projekt wurden unteranderem folgende Befehle verwendet.
 
 Mit Infrastructure as a Code werden Konfigurationsdateien erstellt, die Ihre gesamten Infrastrukturspezifikationen enthalten, wodurch Sie Konfigurationen einfacher bearbeiten und verteilen können. Es stellt außerdem sicher, dass Sie jedes Mal dieselbe Umgebung provisionieren. Zudem kann man so automatisiert Server mit Services zur Verfügung stellen. Die Infrastruktur ist auch jedes mal gleich provisioniert egal ob damit eine oder 1000 Machinen erstellt werden.
 
-In unserem Beispiel haben wir die Services Bin9 DNS, Apache2 Webservice und einen HAProxy anhand eines Cloud-Init Skripts im CLI automatisiert erstellt. Dies auf AWS wie auch auf Azure.
+In unserem Beispiel haben wir die Services Apache2 Webservice und einen HAProxy anhand eines Cloud-Init Skripts im CLI automatisiert erstellt. Dies auf AWS, MaaS wie auch auf Azure.
 
 
 ### B2
