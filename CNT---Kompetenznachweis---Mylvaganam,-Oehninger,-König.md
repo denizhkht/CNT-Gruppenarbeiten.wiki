@@ -3,14 +3,7 @@
 ### A1
 **Ich kenne Services | Ich kann Services in VMs verteilen | Ich kann VMs für Services einsetzen**
 
-Wir haben anhand der erhalten Informationen folgende Punkte realisiert.
-* Webseite wird mit AWS betrieben
-* Apache2 Webserver
-* HAProxy als Loadbalancer im Roundrobin
-* MaaS eingerichtet
-* WireGuard (VPN)
-* Bitvise (SSH Client)
-
+Wir haben für dieses Projekt verschiedene Services wie Bind9, Apache2 und HAProxy in verschiedenen VM's installiert und eingesetzt. Dies auf verschiedenen Cloud Plattformen wie Azure, AWS und dem TBZ MaaS.
 
 ### A2
 **Ich habe etwas von (SSH) Public/Private Keys gehört | Ich kann (SSH) Public/Private Key erklären | Ich kann selber (SSH) Public/Private Keys erstellen und einsetzen**
@@ -199,6 +192,8 @@ HAProxyserver welcher über das Azure Command Line Interace  mit den oben gennan
 ![Azure Virtuelle Machinen](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/C2/Azure_VM_created_over_CLI.png)   
 ### C3
 **Ich kann mittels Lift und Shift Services in die Cloud verschieben, mit Dokumentation | Ich kann mittels Lift und Reshape Services in die Cloud verschieben, mit Dokumentation**
+
+
 
 ### C4
 **Ich kann VMs auf einer Cloud erstellen | Ich kann VMs auf mindestens 2 Cloud erstellen | Ich kann VMs auf mindestens 3 Cloud erstellen**
