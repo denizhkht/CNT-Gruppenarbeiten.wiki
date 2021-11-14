@@ -193,7 +193,9 @@ HAProxyserver welcher über das Azure Command Line Interace  mit den oben gennan
 ### C3
 **Ich kann mittels Lift und Shift Services in die Cloud verschieben, mit Dokumentation | Ich kann mittels Lift und Reshape Services in die Cloud verschieben, mit Dokumentation**
 
-
+Die Cloud und Cloud Services kommen immer mehr. Es soll immer mehr vereinfacht und mit wenig administrativem Aufwand in der Cloud betrieben werden. 
+Oft können Services direkt einfach in die Cloud migriert werden, also lift and Shift.
+In vielen Fällen ist es jedoch ratsam nicht einfach lift and Shift zu machen, sondern vorgängig zu überlegen, was optimiert und verbessert werden kann. Z.B. ob eine Datenbank dezentral zum eigentlichen Service gebaut werden kann und z.B. im PaaS betrieben werden kann. So können die Applikationsserver skalierbar gemacht werden und mittels z.B. Cloud-Init Skripts automatisiert installiert werden. Dies nennt man Lift and Reshape.
 
 ### C4
 **Ich kann VMs auf einer Cloud erstellen | Ich kann VMs auf mindestens 2 Cloud erstellen | Ich kann VMs auf mindestens 3 Cloud erstellen**
