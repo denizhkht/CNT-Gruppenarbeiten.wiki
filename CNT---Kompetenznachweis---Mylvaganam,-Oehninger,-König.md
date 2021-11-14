@@ -199,3 +199,7 @@ HAProxyserver welcher über das Azure Command Line Interace  mit den oben gennan
 **Ich kann VMs auf einer Cloud erstellen | Ich kann VMs auf mindestens 2 Cloud erstellen | Ich kann VMs auf mindestens 3 Cloud erstellen**
 
 Für dieses Projekt wurden VMs auf AWS (Webserver), Azure (HAProxy) und MaaS (DNS Server) aufgesetzt.
+
+![MaaS](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/C4/2021-11-14_18h21_10.png)
+![Azure](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/C4/Azure_VM_created_over_CLI.png)
+![AWS](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/C4/AWS_instances_created_over_CLI_new.png)
