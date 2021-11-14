@@ -48,7 +48,7 @@ In diesem Projekt wurden unteranderem folgende Pakete mit dem Befehl apt install
 * Bind9 (DNS Service)
 * HAProxy (Proxy Service)
 
-Die Pakete kann man in Linux Foren, Google oder mit dem Befehl "apt search" finden.
+Die Pakete kann man in Linux Foren, Google oder mit dem Befehlen `apt search` oder `apt-cache search` finden.
 
 ### A5
 **Ich kann ein paar Linux Befehle aufzählen | Ich kann ein paar Linux Befehle verwenden | Ich kann Linux Befehle einsetzen und deren Funktion erklären**
