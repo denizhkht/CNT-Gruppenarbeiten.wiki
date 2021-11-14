@@ -205,9 +205,12 @@ In vielen Fällen ist es jedoch ratsam nicht einfach lift and Shift zu machen, s
 **Ich kann VMs auf einer Cloud erstellen | Ich kann VMs auf mindestens 2 Cloud erstellen | Ich kann VMs auf mindestens 3 Cloud erstellen**
 
 Für dieses Projekt wurden VMs auf MaaS (DNS Server), Azure (HAProxy) und  AWS (Webserver) aufgesetzt. <br>
-MaaS
+
+**MaaS**
 ![MaaS](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/C4/2021-11-14_18h21_10.png)
-Azure
+
+**Azure**
 ![Azure](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/C4/Azure_VM_created_over_CLI.png)
-AWS
+
+**AWS**
 ![AWS](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/C4/AWS_instances_created_over_CLI_new.png)
