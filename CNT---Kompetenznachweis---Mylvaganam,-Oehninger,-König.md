@@ -112,12 +112,37 @@ Hier ein Beispiel, welches all die wichtigsten Einträge verwendet:
 ### B4
 **Ich habe von der Markdown Language YAML gehört | Ich kann den Aufbau einer YAML Datei erklären | Ich kann eine valide YAML Datei erstellen, z.B. mit VSCode**
 
+Wir haben von der YAML Markdown Language gehört und haben das YAML Format verwendet um unsere Cloud-Init Dateien zu speichern.
+
+Eine YAML Datei beginnt immer mit "---" welches den Start einer YAML Datei markiert.
+
 ### B5
 **Ich kenne Versionsverwaltungssysteme wie Git | Ich kann die Cloud-init Scripte in einem Git Repository ablegen | Ich kann die Cloud-init Scripte mit Dokumentation (z.B. als Markdown) in einem Git Repository ablegen**
 
+Wir haben für unser Projekt einen Github Repository erstellt wo wir unsere Konfigurationsdateien wie auch die weiteren Dateien wie die Website abgelegt haben um diese auch mit den Cloud-Init Skripts bei der installation herunterzuladen und für die Konfiguration zu verwenden.
+
+Hier in diesem Wiki Dokumentieren wir unser Projekt mit Markdown in unserem Github Repository.
 
 ### B6
 **Ich kenne Git Funktionen wie git clone | Ich kenne Git Funktionen zur Repository Pflege wie git pull, commit und push | Ich kann ein Git Repository mittels dem SSH Protokoll nachführen**
+
+Für Git gibt es folgende wichtige funktionen:
+
+* git init
+* git status
+* git add
+* git pull
+* git commit
+* git push
+* git log
+
+Um sein Github Repository über SSH zu managen muss man sich mit folgenden SSH Befehlen an Github verbinden und anmelden:
+* ssh -i "PrivatKeyFile" -T "username"@github.com
+
+Mittels z.B. Bitvise kann ein Key Pair generiert werden (siehe Punkt A2) wo der Public Key auf Github hochgeladen werden kann.
+![GitHub SSH Key](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/B6/GitHubSSHKey.png)
+
+Danach kann mit den Befehlen via SSH das Repository bearbeitet werden.
 
 ***
 # Kompetenzen C
