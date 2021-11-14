@@ -143,6 +143,10 @@ Danach kann mit den Befehlen via SSH das Repository bearbeitet werden.
 ### C1
 **Ich kenne die Cloud Services | Ich kann die Cloud Services erklären | Ich kann die Cloud Services einsetzen**
 
+Einfach ausgedrückt sind Cloud Services die Bereitstellung von Computing-Services, einschliesslich Servern, Speicher, Datenbanken, Netzwerken und Software über das Internet („die Cloud“), um schnellere Innovationen, flexible Ressourcen und skalierbarkeit zu erreichen.
+
+Im Rahmen dieses Projekts haben wir somit von den Vorteilen der Cloud Services, in diesem Fall AWS, Azure und der TBZ eigenen MaaS, gebrauch gemacht.
+
 ### C2
 **Ich kenne Cloud CLIs | Ich kann die Funktionsweise von Cloud CLI erklären und habe diese Dokumentiert | Ich kann Cloud CLI Tools einsetzen und habe diese mit Beispielen Dokumentiert**
 
