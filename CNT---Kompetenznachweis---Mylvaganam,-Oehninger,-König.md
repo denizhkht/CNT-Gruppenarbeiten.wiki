@@ -83,6 +83,15 @@ In unserem Beispiel haben wir die Services Apache2 Webservice und einen HAProxy 
 ### B2
 **Ich kenne Produkte für Automatisierung | Ich kann VMs, anhand der Cloud-init Beispiele automatisiert aufsetzen | Ich kann VMs mit eigenen Cloud-init Scripten aufsetzen**
 
+Wir kennen die Möglichkeit mit einem Cloud-Init Skript Server mit Services automatisiert zu installieren. Auch haben wir von Terraform gehört.
+
+Für unsere Server mit den Services Apache2 und HAProxy haben wir eigene Cloud-Init Skripts geschrieben um diese zu installieren und die benötigten Dateien für die Website von einem Github Repository mit zip herunterzuladen und bereitzustellen.
+
+[Webservice Cloud-Init](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/configfile/website_cloud-init.yml) <br>
+[HAProxy Cloud-Init](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/configfile/haproxy_cloud-init.yml)
+
+Beim HAProxy Cloud-Init Skript müssen die folgenden Werte <server1 name> <public IP 1> und <server2 name> <public IP 2> noch angepasst werden da sich bei AWS wie auch Azure die public IP ändert.
+
 ### B3
 **Ich kenne Cloud-init | Ich kenne die wichtigsten Cloud-init Einträge und habe diese Dokumentiert | Ich habe Cloud-init mit Beispielen Dokumen**
 
