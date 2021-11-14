@@ -85,15 +85,29 @@ In unserem Beispiel haben wir die Services Apache2 Webservice und einen HAProxy 
 
 Wir kennen die Möglichkeit mit einem Cloud-Init Skript Server mit Services automatisiert zu installieren. Auch haben wir von Terraform gehört.
 
-Für unsere Server mit den Services Apache2 und HAProxy haben wir eigene Cloud-Init Skripts geschrieben um diese zu installieren und die benötigten Dateien für die Website von einem Github Repository mit zip herunterzuladen und bereitzustellen.
+Für unsere Server mit den Services Apache2 und HAProxy haben wir eigene Cloud-Init Skripts geschrieben um diese zu installieren und die benötigten Dateien für die Website von einem Github Repository mit wget herunterzuladen und mit zip zu entpacken und danach im Webservice bereitzustellen.
+
+Für den HAProxy haben wir ein Cloud-Init Sktipt erstellt, welches neben der Installation von HAProxy mit echo die Konfigurationsdateien anpasst.
 
 [Webservice Cloud-Init](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/configfile/website_cloud-init.yml) <br>
 [HAProxy Cloud-Init](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/configfile/haproxy_cloud-init.yml)
 
-Beim HAProxy Cloud-Init Skript müssen die folgenden Werte <server1 name> <public IP 1> und <server2 name> <public IP 2> noch angepasst werden da sich bei AWS wie auch Azure die public IP ändert.
+Beim HAProxy Cloud-Init Skript müssen die folgenden Werte "server1 name", "public IP 1" und "server2 name", "public IP 2" noch angepasst werden, da wir die public IP's der Server noch nicht kennen.
 
 ### B3
-**Ich kenne Cloud-init | Ich kenne die wichtigsten Cloud-init Einträge und habe diese Dokumentiert | Ich habe Cloud-init mit Beispielen Dokumen**
+**Ich kenne Cloud-init | Ich kenne die wichtigsten Cloud-init Einträge und habe diese Dokumentiert | Ich habe Cloud-init mit Beispielen Dokumentiert**
+
+Die wichtigsten zu nennenden Cloud-Init Einträge sind die folgenden:
+
+* users: Dient zum Erstellen und konfigurieren von Usern.
+* packages: Beschreibt, in einem Array, welche Linux Packages installiert werden sollen.
+* runcmd: Beschreibt, in einem Array, welche Shell (sh) Befehle ausgeführt werden sollen.
+* write_files: dient zum Erstellen von (Konfigurations-)Dateien.
+
+Für unsere Cloud-Init Skripts verwenden wir die Befehle "packages:" und "runcmd:"
+
+Hier ein Beispiel, welches all die wichtigsten Einträge verwendet:
+![Beispiel Cloud-Init Skript](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/B3/Cloud-init_Beispiel.png)
 
 ### B4
 **Ich habe von der Markdown Language YAML gehört | Ich kann den Aufbau einer YAML Datei erklären | Ich kann eine valide YAML Datei erstellen, z.B. mit VSCode**
