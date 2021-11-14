@@ -119,7 +119,7 @@ Hier in diesem Wiki Dokumentieren wir unser Projekt mit Markdown in unserem Gith
 ### B6
 **Ich kenne Git Funktionen wie git clone | Ich kenne Git Funktionen zur Repository Pflege wie git pull, commit und push | Ich kann ein Git Repository mittels dem SSH Protokoll nachführen**
 
-Für Git gibt es folgende wichtige funktionen:
+Für Git gibt es folgende wichtige Funktionen:
 
 * git init
 * git status
