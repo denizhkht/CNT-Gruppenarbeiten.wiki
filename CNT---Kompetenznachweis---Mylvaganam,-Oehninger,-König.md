@@ -168,7 +168,7 @@ Wir haben für dieses Projekt zwei Ubuntu Server 20.04 VMs mit dem folgenden Bef
 
 `aws ec2 run-instances --image-id ami-0a49b025fffbbdac6 --security-group-ids CNT --instance-type t2.micro --count 2 --key-name CNT --user-data file://website_cloud-init.yml`
 
-![AWS CLI VM creation](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/C2/AWS_CLI_VMcreation_new.png)
+![AWS CLI VM creation](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/C2/AWS_CLI_VMcreation.png)
 
 Befehl um alle Instanzen des Types t2.micro anzuzeigen, dies wird benötigt um die Public IPs der Instanzen herauszufinden.
 
