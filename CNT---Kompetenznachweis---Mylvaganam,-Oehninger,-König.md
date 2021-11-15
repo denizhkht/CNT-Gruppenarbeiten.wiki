@@ -122,6 +122,9 @@ Hier der Link zu unseren selbst erstellten Cloud-Init Skripts basierend auf dem 
 [HA Proxy Cloud-Init Skript](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/configfile/haproxy_cloud-init.yml) <br>
 [Webservice Cloud-Init Skript](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/configfile/website_cloud-init.yml)
 
+Unter diesem Link kann das Skript validiert werden:
+[YAMLvalidator](http://www.yamllint.com/)
+
 ### B5
 **Ich kenne Versionsverwaltungssysteme wie Git | Ich kann die Cloud-init Scripte in einem Git Repository ablegen | Ich kann die Cloud-init Scripte mit Dokumentation (z.B. als Markdown) in einem Git Repository ablegen**
 
