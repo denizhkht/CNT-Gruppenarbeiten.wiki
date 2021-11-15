@@ -174,6 +174,8 @@ Befehl um alle Instanzen des Types t2.micro anzuzeigen, dies wird benötigt um d
 
 `aws ec2 describe-instances --filters "Name=instance-type,Values=t2.micro"`
 
+![AWS ec2 show instances](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/C2/AWS_CLI_show_instances.png)
+
 Virtuelle Machinen (EC2 Instanzen) welche über den oben genannten Befehl erstellt wurden.
 ![AWS VMs created over CLI](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/C2/AWS_instances_created_over_CLI_new.png)
 
