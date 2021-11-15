@@ -118,7 +118,9 @@ Hier ein Beispiel, welches all die wichtigsten Einträge verwendet:
 
 Wir haben von der YAML Markdown Language gehört und haben das YAML Format verwendet um unsere Cloud-Init Dateien zu speichern.
 
-Eine YAML Datei beginnt immer mit "---" welches den Start einer YAML Datei markiert.
+Hier der Link zu unseren selbst erstellten Cloud-Init Skripts basierend auf dem YAML Format:
+[HA Proxy Cloud-Init Skript](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/configfile/haproxy_cloud-init.yml) <br>
+[Webservice Cloud-Init Skript](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/configfile/website_cloud-init.yml)
 
 ### B5
 **Ich kenne Versionsverwaltungssysteme wie Git | Ich kann die Cloud-init Scripte in einem Git Repository ablegen | Ich kann die Cloud-init Scripte mit Dokumentation (z.B. als Markdown) in einem Git Repository ablegen**
