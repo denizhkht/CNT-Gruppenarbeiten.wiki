@@ -24,7 +24,7 @@ Metal as a Service (MAAS) ist eine Software, um einfach Hardware-Server einzuric
 
 Die VPN Verbindung wird mit WireGuard gemacht.
 WireGuard kann mit folgendem [Link](https://www.wireguard.com/install/) heruntergeladen werden.
-Die Lehrperson hat uns die Daten auf dem Zentralen VPN Server _cloud.tbz.ch_ zur zur Verfügung gestellt.
+Die Lehrperson hat uns die Daten auf dem Zentralen VPN Server _**cloud.tbz.ch**_ zur zur Verfügung gestellt.
 
 ### D4
 **Ich kann eine abgesicherte Cloud Umgebung aufsetzen | Ich kann eine abgesicherte Hybrid Cloud Umgebung aufsetzen | Ich kann eine abgesicherte Multicloud Umgebung aufsetzen**
