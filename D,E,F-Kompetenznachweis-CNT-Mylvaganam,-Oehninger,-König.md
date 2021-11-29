@@ -22,3 +22,6 @@ Hier nun die Dokumentation zu den gegebenen Kompetenzpunkten:
 
 ### D4
 **Ich kann eine abgesicherte Cloud Umgebung aufsetzen | Ich kann eine abgesicherte Hybrid Cloud Umgebung aufsetzen | Ich kann eine abgesicherte Multicloud Umgebung aufsetzen**
+
+### E1
+**Ich kenne Service Discovery | Ich kann Service Discovery erklären | Ich kann die Service Discovery Umsetzungen einsetzen und dokumentieren**
