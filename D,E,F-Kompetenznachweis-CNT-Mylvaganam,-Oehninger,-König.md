@@ -28,13 +28,13 @@ Die VPN Verbindung wird mit WireGuard gemacht.
 WireGuard kann mit folgendem [Link](https://www.wireguard.com/install/) heruntergeladen werden.
 Die Lehrperson hat uns die Daten auf dem Zentralen VPN Server _**cloud.tbz.ch**_ zur zur Verfügung gestellt.
 
-* sudo apt install y wireguard nfs common openssh server
+* `sudo apt install -y wireguard nfs-common openssh-server`
 * mkdir config
-* sudo mount t nfs 10.0.40.8:/ data config config # Gateway mit Konfigurationsdatein
-* tar xvzf config wireguard / wg <Eure Gruppe N>.38.tgz 08.conf
+* sudo mount -t nfs 10.0.40.8:/data/config config
+* tar xvzf config/wireguard/wg4.38.tgz 08.conf
 * sudo mv 08.conf / etc wireguard /wg0.conf
-* sudo systemctl enable wg quick@wg0.service
-* sudo systemctl start wg quick@wg0.service
+* sudo systemctl enable wg-quick@wg0.service
+* sudo systemctl start wg-quick@wg0.service
 
 ### D4
 **Ich kann eine abgesicherte Cloud Umgebung aufsetzen | Ich kann eine abgesicherte Hybrid Cloud Umgebung aufsetzen | Ich kann eine abgesicherte Multicloud Umgebung aufsetzen**
