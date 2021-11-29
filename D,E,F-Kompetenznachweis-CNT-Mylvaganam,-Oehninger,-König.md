@@ -39,9 +39,9 @@ Entpackt die gezippte Datei
 * `sudo mv 08.conf /etc/wireguard/wg0.conf` <br>
 Verschiebe die Datei 08.conf nach /etc/wireguard/wg0.conf
 * `sudo systemctl enable wg-quick@wg0.service` <br>
-Aktiviert den Dienst wg-quick@wg0.service
+Aktiviert den Dienst _wg-quick@wg0.service_
 * `sudo systemctl start wg-quick@wg0.service` <br>
-Startet den Dienst wg-quick@wg0.service
+Startet den Dienst _wg-quick@wg0.service_
 
 ### D4
 **Ich kann eine abgesicherte Cloud Umgebung aufsetzen | Ich kann eine abgesicherte Hybrid Cloud Umgebung aufsetzen | Ich kann eine abgesicherte Multicloud Umgebung aufsetzen**
