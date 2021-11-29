@@ -23,7 +23,7 @@ Metal as a Service (MAAS) ist eine Software, um einfach Hardware-Server einzuric
 **Ich kenne VPN | Ich kann VPN einsetzen, bzw. konfigurieren | Ich kann VPN mittels Metadata konfigurieren**
 
 Die VPN Verbindung wird mit WireGuard gemacht.
-WireGuard kann mit folgendem [Link](https://www.bitvise.com/download-area) heruntergeladen werden.
+WireGuard kann mit folgendem [Link](https://www.wireguard.com/install/) heruntergeladen werden.
 
 ### D4
 **Ich kann eine abgesicherte Cloud Umgebung aufsetzen | Ich kann eine abgesicherte Hybrid Cloud Umgebung aufsetzen | Ich kann eine abgesicherte Multicloud Umgebung aufsetzen**
