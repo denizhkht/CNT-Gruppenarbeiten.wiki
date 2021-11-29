@@ -9,9 +9,10 @@ Somit haben wir uns entschieden mit den 3 Cloud Plattformen AWS, Azure und die T
 
 Hier nun die Dokumentation zu den gegebenen Kompetenzpunkten:
 
-# Kompetenzen A
+# Kompetenzen D
 
-### A1
-**Ich kenne Services | Ich kann Services in VMs verteilen | Ich kann VMs für Services einsetzen**
+### D1
+**Ich kenne Metal as a Service | Ich kann Metal as a Service erklären, mit Dokumentation | Ich kann Metal as a Service mit Beispielen erklären**
 
-Wir haben für dieses Projekt verschiedene Services wie Bind9, Apache2 und HAProxy in verschiedenen VM's installiert und eingesetzt. Dies auf verschiedenen Cloud Plattformen wie Azure, AWS und dem TBZ MaaS.
+### D2
+**Ich kenne die Maas.io Umgebung | Ich kann eine Maas.io Umgebung aufsetzen | Ich kann weitergehende Konzepte von Maas.io einsetzen, wie Region Controller, VLANs, Monitoring etc.**
