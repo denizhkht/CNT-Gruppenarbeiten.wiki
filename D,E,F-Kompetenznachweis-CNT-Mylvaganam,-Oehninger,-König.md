@@ -16,3 +16,6 @@ Hier nun die Dokumentation zu den gegebenen Kompetenzpunkten:
 
 ### D2
 **Ich kenne die Maas.io Umgebung | Ich kann eine Maas.io Umgebung aufsetzen | Ich kann weitergehende Konzepte von Maas.io einsetzen, wie Region Controller, VLANs, Monitoring etc.**
+
+### D3
+**Ich kenne VPN | Ich kann VPN einsetzen, bzw. konfigurieren | Ich kann VPN mittels Metadata konfigurieren**
