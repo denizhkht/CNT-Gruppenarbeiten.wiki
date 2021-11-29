@@ -22,7 +22,7 @@ Metal as a Service (MAAS) ist eine Software, um einfach Hardware-Server einzuric
 ### D3
 **Ich kenne VPN | Ich kann VPN einsetzen, bzw. konfigurieren | Ich kann VPN mittels Metadata konfigurieren**
 
-Virtual Private Network bezeichnet eine Netzwerkverbindung, die von Unbeteiligten nicht einsehbar ist, und hat zwei unterschiedliche Bedeutungen: Das konventionelle VPN bezeichnet ein virtuelles privates Kommunikationsnetz.
+VPN bedeutet Virtuelles Privates Netzwerk (aus dem Englischen „Virtual Private Network“). Eine VPN-Verbindung bietet die Möglichkeit, von aussen auf ein bestehendes Netzwerk zuzugreifen. Dabei kann es sich um ein Unternehmens- aber auch um ein privates Netzwerk handeln.
 
 Die VPN Verbindung wird mit WireGuard gemacht.
 WireGuard kann mit folgendem [Link](https://www.wireguard.com/install/) heruntergeladen werden.
