@@ -26,7 +26,8 @@ VPN bedeutet Virtuelles Privates Netzwerk (aus dem Englischen „Virtual Private
 
 Die VPN Verbindung wird mit WireGuard gemacht.
 WireGuard kann mit folgendem [Link](https://www.wireguard.com/install/) heruntergeladen werden.
-Die Lehrperson hat uns die Daten auf dem Zentralen VPN Server _**cloud.tbz.ch**_ zur zur Verfügung gestellt.
+Die Lehrperson hat uns die Konfigurationsdaten für WireGuard auf dem Zentralen VPN Server _**cloud.tbz.ch**_ zur zur Verfügung gestellt.
+Mit den untenstehenden Befehlen wurde WireGuard auf dem MaaS installiert und konfiguriert.
 
 * `sudo apt install -y wireguard nfs-common openssh-server` <br>
 Installation von WireGuard
