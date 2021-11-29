@@ -29,8 +29,8 @@ Hier nun die Dokumentation zu den gegebenen Kompetenzpunkten:
 ### E1
 **Ich kenne Service Discovery | Ich kann Service Discovery erklären | Ich kann die Service Discovery Umsetzungen einsetzen und dokumentieren**
 
+***
 # Kompetenzen F
 
-***
 ### F1
 **Ich kenne Konzepte für die Persistenz von Daten | Ich kann Persistenz in Maas.io integrieren | Ich kann Persistenz und Sicherung der Daten implementieren und dokumentieren**
