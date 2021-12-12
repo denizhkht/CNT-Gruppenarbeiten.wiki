@@ -16,8 +16,23 @@ Hier nun die Dokumentation zu den gegebenen Kompetenzpunkten:
 
 Metal as a Service (MAAS) ist eine Software, um einfach Hardware-Server einzurichten. Der Name soll ausdrücken, dass hiermit das Einrichten von physischen Servern so einfach ist wie das Einrichten von Servern in der Cloud.
 
+Metal as a Service ist wie z.B. das Konzept IaaS Infrastructure as a Service wo mit vielen Computern eine "Cloud" gebaut wird womit dann einfach und dynamisch Server deployed werden können wie in einem hyperscale Konzept. 
+
 ### D2
 **Ich kenne die Maas.io Umgebung | Ich kann eine Maas.io Umgebung aufsetzen | Ich kann weitergehende Konzepte von Maas.io einsetzen, wie Region Controller, VLANs, Monitoring etc.**
+
+Wir haben in unserem TBZ Lab in der Lab umgebung eine eigene Maas.io installiert und in betrieb genommen. 
+
+Von der Schule haben wir 4 Clients erhalten die wir selber verkabeln und ins Netzwerk einbinden mussten. Mit einem Unifi Edge Router haben wir unser eigenes Netzwerk 10.0.44.0/24 erstellt und mit einem bereits gelieferten USB Stick Ubuntu auf dem Client, welcher der Maas Rack Server werden soll, installiert. Dem Rack Server haben wir die IP 10.0.44.8 gegeben.
+
+Als das Netzwerk konfiguriert und das Ubuntu installiert war haben wir das Maas.io mit den folgenden Befehlen installiert:
+
+sudo add-apt-repository ppa:maas/3.0-next
+sudo apt update
+sudo apt upgrade -y
+sudo apt install -y maas jq markdown nmap traceroute git curl wget openssh-server
+
+Die 3 weiteren Clients wurden dann vom Maas über PXE Boot erkannt und konfiguriert. Diese haben wir dann als KVM Hosts deployed.
 
 ### D3
 **Ich kenne VPN | Ich kann VPN einsetzen, bzw. konfigurieren | Ich kann VPN mittels Metadata konfigurieren**
