@@ -41,7 +41,7 @@ VPN bedeutet Virtuelles Privates Netzwerk (aus dem Englischen „Virtual Private
 
 Die VPN Verbindung wird mit WireGuard gemacht.
 WireGuard kann mit folgendem [Link](https://www.wireguard.com/install/) heruntergeladen werden.
-Die Lehrperson hat uns die Konfigurationsdaten für WireGuard auf dem Zentralen VPN Server _**cloud.tbz.ch**_ zur zur Verfügung gestellt.
+Die Lehrperson hat uns die Konfigurationsdaten für WireGuard auf dem Zentralen VPN Server _**cloud.tbz.ch**_ zur Verfügung gestellt.
 Mit den untenstehenden Befehlen wurde WireGuard auf dem MaaS installiert und konfiguriert.
 
 * `sudo apt install -y wireguard nfs-common openssh-server` <br>
@@ -58,6 +58,33 @@ Verschiebe die Datei 08.conf nach /etc/wireguard/wg0.conf
 Aktiviert den Dienst
 * `sudo systemctl start wg-quick@wg0.service` <br>
 Startet den Dienst
+
+Um ein VPN bereits beim installieren einer Maschine zu konfigurieren hat das Maas die Möglichkeiten über "Curtin" und den Informationen, die er über die "Metadaten" erhält.
+
+Dafür haben wir bereits vorgefertigte Wireguard Konfigurationen pro Gruppe erhalten. Diese sind in einem tar File zusammengefasst. Dieses File haben wir mit base64 konvertiert und den String im Maas unter dem Menüpunkt "AZ" als Description eingepflegt.
+
+Nun um auf diese Informationen zugreifen zu können haben wir folgendes Cloud-Init Skript verwendet:
+
+#cloud-config Ubuntu 18.04
+debconf_selections:
+ maas: |
+  {{for line in str(curtin_preseed).splitlines()}}
+  {{line}}
+  {{endfor}}
+#
+late_commands:
+  maas: [wget, '--no-proxy', {{node_disable_pxe_url|escape.json}}, '--post-data', {{node_disable_pxe_data|escape.json}}, '-O', '/dev/null']
+  10_git: ["curtin", "in-target", "--", "sh", "-c", "apt-get -y install git curl wget jq markdown nmap traceroute"]
+{{if 'cloud-init' in (node.tag_names())}}
+  20_git: ["curtin", "in-target", "--", "sh", "-c", "git clone {{node.description}} /opt/lernmaas"]
+  25_run: ["curtin", "in-target", "--", "sh", "-c", "cp /opt/lernmaas/cloud.cfg.d/* /etc/cloud/cloud.cfg.d/"]
+{{else}}
+  30_git: ["curtin", "in-target", "--", "sh", "-c", "git clone https://github.com/mc-b/lernmaas /opt/lernmaas"]
+  35_run: ["curtin", "in-target", "--", "sh", "-c", "cp /opt/lernmaas/cloud.cfg.d/* /etc/cloud/cloud.cfg.d/"]
+{{endif}}
+  55_vwg: ["curtin", "in-target", "--", "sh", "-c", "/bin/echo {{node.zone.description}} >/opt/lernmaas/wireguard"]
+  60_tag: ["curtin", "in-target", "--", "sh", "-c", "/bin/echo {{node.tag_names()}} >/opt/lernmaas/tags"]
+  70_wig: ["curtin", "in-target", "--", "sh", "-c", "cd /opt/lernmaas && wget https://raw.githubusercontent.com/mc-b/lernmaas/master/services/wireguard.sh && bash -x ./wireguard.sh" ]
 
 ### D4
 **Ich kann eine abgesicherte Cloud Umgebung aufsetzen | Ich kann eine abgesicherte Hybrid Cloud Umgebung aufsetzen | Ich kann eine abgesicherte Multicloud Umgebung aufsetzen**
