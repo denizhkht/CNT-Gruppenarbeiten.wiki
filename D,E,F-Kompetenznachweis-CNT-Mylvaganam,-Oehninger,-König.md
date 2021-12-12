@@ -67,7 +67,7 @@ Nun um auf diese Informationen zugreifen zu können haben wir folgendes Cloud-In
 
 [MaasPreseed](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/configfile/MaasPreseed.yml)
 
-Hier eine kurze erklärung der Befehlszeilen im MaasPreseed.yml Cloud-Init Skript:
+Hier eine kurze Erklärung der Befehlszeilen im MaasPreseed.yml Cloud-Init Skript:
 
 10 - Installiert benötigte Packete <br>
 20 + 25 - werden ausgeführt wenn der Tag cloud-init gesetzt ist. Dann wir statt lernmaas das Repository aus dem Feld description geclont.<br>
