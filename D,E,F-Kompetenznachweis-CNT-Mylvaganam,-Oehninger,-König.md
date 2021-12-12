@@ -34,6 +34,13 @@ sudo apt install -y maas jq markdown nmap traceroute git curl wget openssh-serve
 
 Die 3 weiteren Clients wurden dann vom Maas über PXE Boot erkannt und konfiguriert. Diese haben wir dann als KVM Hosts deployed.
 
+Auf dem Maas können auch VLans konfiguriert werden um die Netze logisch zu trennen. Im Maas wird dies im Webinterface unter Subnets gemacht:
+Erstellen eines VLan
+![Maas VLan](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/D2/VLan.png)
+Hinzufügen der Tags zur den Maschinen:
+![VLan2](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/D2/VLan2.png)
+![VLan3](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/D2/VLan3.png)
+
 ### D3
 **Ich kenne VPN | Ich kann VPN einsetzen, bzw. konfigurieren | Ich kann VPN mittels Metadata konfigurieren**
 
