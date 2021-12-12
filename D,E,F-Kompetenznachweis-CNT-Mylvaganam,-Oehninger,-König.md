@@ -110,4 +110,30 @@ Nachdem dieser konfiguriert ist, können andere Systeme im gleichen Subentz 10.4
 `sudo mount -t nfs 10.4.38.8:/data/storage/Webserver1 /var/www/html/`<br>
 `sudo mount -t nfs 10.4.38.8:/data/storage/Webserver2 /var/www/html/`<br>
 
+Um eine Sicherung von unseren Daten (den Webseiten) zu machen, haben wir uns gedacht dies direkt im eigenen Github Repository abzusichern.
+Die Webseiten (HTML Dateien usw.) werden auf unserem persistenten NFS Share abgelegt. Um diese in das Github Repository abzulegen haben wir erstmal Git auf dem Maas Rack Server installiert:
+
+`sudo install git-all`
+`sudo git init`
+`sudo git remote add -mirror CNT denizhkht/CNT-Gruppenarbeiten`
+
+Nun haben wir den remote branch als mirror hinzugefügt.
+
+Für das Git muss ein persönlicher Access Token erstellt werden. Dies kann auf Github.com gemacht werden:
+[Git create Access Token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token)
+
+Um dies auf das Repository zu pushen nutzen wir den Befehl:
+`git push https://<ACESSTOKEN>@github.com/denizhkht/CNT-Gruppenarbeiten`
+
+Um dies zu automatisieren verwenden wir das Tool crontab. Crontab ist ein Task Scheduler mit diesem Befehle automatisiert ausgeführt werden können.
+Mit dem Befehl crontab -e kann dies eingerichtet werden:
+![crontab](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/F1/Crontab.png)
+Folgende Befehlszeilen haben wir hinzugefügt:
+`29 0 * * * sudo zip -r /.git/CNT-Gruppenarbeiten/Webserver1.zip /data/storage/Webserver1/`
+`29 0 * * * sudo zip -r /.git/CNT-Gruppenarbeiten/Webserver2.zip /data/storage/Webserver2/`
+`34 0 * * * git push https://<ACCESSTOKEN>@github.com/denizhkht/CNT-Gruppenarbeiten`
+Somit wird jeden Tag um 00:30 eine Zip Datei der Webseite von Webserver1 und Webserver2 erstellt und auf dem Git-Repository lokal abgelegt. Um 00:35 wird dann einen push Befehl ausgeführt.
+
+
+
 
