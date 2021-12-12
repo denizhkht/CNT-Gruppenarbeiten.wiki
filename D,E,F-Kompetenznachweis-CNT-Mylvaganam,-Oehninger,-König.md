@@ -91,23 +91,23 @@ Hier eine kurze Erklärung der Befehlszeilen im MaasPreseed.yml Cloud-Init Skrip
 
 Um unsere Website Persistent abzuspeichern und von da aus zu sichern, haben wir auf unserem Maas Rack Server eine persistente Ablage erstellt. Dies mit den folgenden Befehlen:
 
-sudo apt-get update
-sudo apt install -y nfs-kernel-server
+`sudo apt-get update`
+`sudo apt install -y nfs-kernel-server`
 
-sudo mkdir -p /data /data/storage/Webserver1
-sudo mkdir -p /data /data/storage/Webserver2
-sudo chown -R ubuntu:ubuntu /data
-sudo chmod 777 /data/storage
+`sudo mkdir -p /data /data/storage/Webserver1`
+`sudo mkdir -p /data /data/storage/Webserver2`
+`sudo chown -R ubuntu:ubuntu /data`
+`sudo chmod 777 /data/storage`
 
-cat <<%EOF% | sudo tee /etc/exports
-# /etc/exports: the access control list for filesystems which may be exported
-#               to NFS clients.    See exports(5)
-# Storage RW
-/data/storage 10.4.38.8/24(rw,sync,no_subtree_check,all_squash,anonuid_1000,anongid=1000)
+`cat <<%EOF% | sudo tee /etc/exports`
+`# /etc/exports: the access control list for filesystems which may be exported`
+`#               to NFS clients.    See exports(5)`
+`# Storage RW`
+`/data/storage 10.4.38.8/24(rw,sync,no_subtree_check,all_squash,anonuid_1000,anongid=1000)`
 
-Nachdem dieser konfiguriert ist, können andere Systeme im gleichen Subentz 10.4.38.8/24 den NFS Share mounten. Um dies sauber abzulegen kriegt jeder Webserver einen eigenen Unterordner auf dem Share mit seinem Hostnamen.
+`Nachdem dieser konfiguriert ist, können andere Systeme im gleichen Subentz 10.4.38.8/24 den NFS Share mounten. Um dies sauber abzulegen kriegt jeder Webserver einen eigenen Unterordner auf dem Share mit seinem Hostnamen.`
 
-sudo mount -t nfs 10.4.38.8:/data/storage/Webserver1 /var/www/html/
-sudo mount -t nfs 10.4.38.8:/data/storage/Webserver2 /var/www/html/
+`sudo mount -t nfs 10.4.38.8:/data/storage/Webserver1 /var/www/html/`
+`sudo mount -t nfs 10.4.38.8:/data/storage/Webserver2 /var/www/html/`
 
 
