@@ -67,6 +67,13 @@ Nun um auf diese Informationen zugreifen zu können haben wir folgendes Cloud-In
 
 [MaasPreseed](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/configfile/MaasPreseed.yml)
 
+Die Befehle im Skript mit Zahlen vorangestellt werden ausgeführt:
+
+10 - Installiert benötigte Packete
+20 + 25 - werden ausgeführt wenn der Tag cloud-init gesetzt ist. Dann wir statt lernmaas das Repository aus dem Feld description geclont.
+30 - 35 - lernmaas Repository clonen und Cloud-init Scripts für Installation abstellen
+55 - 70 - Tags und WireGuard (aus Feld AZ) als Dateien speichern und WireGuard Installation durchführen.
+
 ### D4
 **Ich kann eine abgesicherte Cloud Umgebung aufsetzen | Ich kann eine abgesicherte Hybrid Cloud Umgebung aufsetzen | Ich kann eine abgesicherte Multicloud Umgebung aufsetzen**
 
