@@ -162,7 +162,7 @@ Um dies auf das Repository zu pushen nutzen wir den Befehl:<br>
 
 Um dies zu automatisieren verwenden wir das Tool crontab. Crontab ist ein Task Scheduler mit diesem Befehle automatisiert ausgeführt werden können.
 Mit dem Befehl crontab -e kann dies eingerichtet werden:
-![Crontab](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/F1/Crontab2.png)
+![Crontab](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/F1/Crontab3.png)
 Folgende Befehlszeilen haben wir hinzugefügt:<br>
 `26 0 * * * sudo rm -r /home/ubuntu/CNT-Gruppenarbeiten/Webserver1.zip`<br>
 `26 0 * * * sudo rm -r /home/ubuntu/CNT-Gruppenarbeiten/Webserver2.zip`<br>
