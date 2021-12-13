@@ -128,7 +128,7 @@ Nachdem dieser konfiguriert ist, können andere Systeme im gleichen Subentz 10.4
 `sudo mount -t nfs 10.4.38.8:/data/storage/Webserver2 /var/www/html/`<br>
 
 Um eine Sicherung von unseren Daten (den Webseiten) zu machen, haben wir uns gedacht dies direkt im eigenen Github Repository abzusichern.
-Die Webseiten (HTML Dateien usw.) werden auf unserem persistenten NFS Share abgelegt. Um diese in das Github Repository abzulegen haben wir erstmal Git auf dem Maas Rack Server installiert:
+Die Webseiten (HTML Dateien usw.) werden auf unserem persistenten NFS Share abgelegt. Um diese in das Github Repository abzulegen haben wir erstmal Git auf dem Maas Rack Server installiert:<br>
 
 `sudo install git-all`<br>
 `sudo git init`<br>
@@ -142,8 +142,8 @@ Nun haben wir einen Clone des Repositories und können damit arbeiten.
 Für das Git muss ein persönlicher Access Token erstellt werden. Dies kann auf Github.com gemacht werden:
 [Git create Access Token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token)
 
-Um dies auf das Repository zu pushen nutzen wir den Befehl:
-`git push https://<ACESSTOKEN>@github.com/denizhkht/CNT-Gruppenarbeiten`
+Um dies auf das Repository zu pushen nutzen wir den Befehl:<br>
+`git push https://<ACESSTOKEN>@github.com/denizhkht/CNT-Gruppenarbeiten`<br>
 
 Um dies zu automatisieren verwenden wir das Tool crontab. Crontab ist ein Task Scheduler mit diesem Befehle automatisiert ausgeführt werden können.
 Mit dem Befehl crontab -e kann dies eingerichtet werden:
