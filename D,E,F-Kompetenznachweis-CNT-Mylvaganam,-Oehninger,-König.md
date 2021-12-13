@@ -110,6 +110,11 @@ Beim Service Discovery ist die Idee Services im Netzwerk anzusprechen oder zu er
 Wir haben die DNS Einträge wie folgt auf dem MaaS eingerichtet.
 ![](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/E1/DNS_MaaS.png)
 
+Auf dem MaaS haben wir auch mit dem folgendem Cloud-Init Script einen Reverseproxy eingerichtet welcher über das Wireguard VPN und die oben erstellten DNS A reconds den Zugriff auf unsere Webseiten in der Cloud ermöglicht.
+
+[Reverse Proxy Cloud-Init](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/configfile/reverseproxy_maas.yml)
+![Reverse Proxy Cloud-Init](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/E1/Cloud-Init_reverseproxy.png)
+
 ***
 # Kompetenzen F
 
