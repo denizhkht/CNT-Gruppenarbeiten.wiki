@@ -133,7 +133,7 @@ Die Webseiten (HTML Dateien usw.) werden auf unserem persistenten NFS Share abge
 `sudo install git-all`<br>
 `sudo git init`<br>
 `git clone https://github.com/denizhkht/CNT-Gruppenarbeiten.git`<br>
-Um meinen User für Github zu konfigurieren habe ich noch folgende Befehle eingegeben mit meinen Github User Informationen:
+Um meinen User für Github zu konfigurieren habe ich noch folgende Befehle eingegeben mit meinen Github User Informationen:<br>
 `git config --global user.email lukas.koenig@edu.tbz.ch`<br>
 `git config --global user.name Jinduujuun`<br>
 
