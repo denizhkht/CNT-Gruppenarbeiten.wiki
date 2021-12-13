@@ -88,8 +88,9 @@ Hier eine kurze Erklärung der Befehlszeilen im MaasPreseed.yml Cloud-Init Skrip
 
 Wir habe für diese Kompetenz auf AWS & Azure jeweils einen Websever mit folgenden Cloud-init files erstellt.<br>
 [Webserver1 Cloud-Init](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/configfile/Webserver1.yml)<br>
-[Wenserver2 Cloud-Init](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/configfile/Webserver2.yml)
+[Webserver2 Cloud-Init](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/configfile/Webserver2.yml)
 
+![Cloud-Init_Webserver1_packages.png](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/D4/Cloud-Init_Webserver1_packages.png)
 ***
 # Kompetenzen E
 
