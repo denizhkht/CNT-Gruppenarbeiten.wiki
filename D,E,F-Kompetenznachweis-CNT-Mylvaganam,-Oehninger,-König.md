@@ -96,6 +96,9 @@ Wir habe für diese Kompetenz auf AWS & Azure jeweils einen Websever mit folgend
 ### E1
 **Ich kenne Service Discovery | Ich kann Service Discovery erklären | Ich kann die Service Discovery Umsetzungen einsetzen und dokumentieren**
 
+Wir haben den DNS wie folgt auf dem MaaS eingerichtet.
+![](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/E1/DNS_MaaS.png)
+
 ***
 # Kompetenzen F
 
