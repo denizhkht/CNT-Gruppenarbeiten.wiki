@@ -86,6 +86,10 @@ Hier eine kurze Erklärung der Befehlszeilen im MaasPreseed.yml Cloud-Init Skrip
 ### D4
 **Ich kann eine abgesicherte Cloud Umgebung aufsetzen | Ich kann eine abgesicherte Hybrid Cloud Umgebung aufsetzen | Ich kann eine abgesicherte Multicloud Umgebung aufsetzen**
 
+Wir habe für diese Kompetenz auf AWS & Azure jeweils einen Websever mit folgenden Cloud-init files erstellt 
+[Webserver1 Cloud-Init](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/configfile/Webserver1.yml)
+[Wenserver2 Cloud-Init](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/configfile/Webserver2.yml)
+
 ***
 # Kompetenzen E
 
