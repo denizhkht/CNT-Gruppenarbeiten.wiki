@@ -91,6 +91,9 @@ Wir habe für diese Kompetenz auf AWS & Azure jeweils einen Websever mit folgend
 [Webserver2 Cloud-Init](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/configfile/Webserver2.yml)
 
 ![Cloud-Init_Webserver1_packages.png](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/D4/Cloud-Init_Webserver1_packages.png)
+![Cloud-Init_Webserver1_write_files.png](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/D4/Cloud-Init_Webserver1_write_files.png)
+![Cloud-Init_Webserver1_runcmd.png](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/D4/Cloud-Init_Webserver1_runcmd.png)
+
 ***
 # Kompetenzen E
 
