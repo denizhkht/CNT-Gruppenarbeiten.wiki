@@ -29,10 +29,10 @@ Von der Schule haben wir 4 Clients erhalten die wir selber verkabeln und ins Net
 
 Als das Netzwerk konfiguriert und das Ubuntu installiert war haben wir das Maas.io mit den folgenden Befehlen installiert:
 
-sudo add-apt-repository ppa:maas/3.0-next
-sudo apt update
-sudo apt upgrade -y
-sudo apt install -y maas jq markdown nmap traceroute git curl wget openssh-server
+`sudo add-apt-repository ppa:maas/3.0-next`<br>
+`sudo apt update`<br>
+`sudo apt upgrade -y`<br>
+`sudo apt install -y maas jq markdown nmap traceroute git curl wget openssh-server`<br>
 
 Die 3 weiteren Clients wurden dann vom Maas über PXE Boot erkannt und konfiguriert. Diese haben wir dann als KVM Hosts deployed.
 
@@ -162,7 +162,7 @@ Um dies auf das Repository zu pushen nutzen wir den Befehl:<br>
 
 Um dies zu automatisieren verwenden wir das Tool crontab. Crontab ist ein Task Scheduler mit diesem Befehle automatisiert ausgeführt werden können.
 Mit dem Befehl crontab -e kann dies eingerichtet werden:
-![Crontab](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/F1/Crontab1.png)
+![Crontab](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/F1/Crontab2.png)
 Folgende Befehlszeilen haben wir hinzugefügt:<br>
 `29 0 * * * sudo zip -r /home/ubuntu/CNT-Gruppenarbeiten/Webserver1.zip /data/storage/Webserver1/`<br>
 `29 0 * * * sudo zip -r /home/ubuntu/CNT-Gruppenarbeiten/Webserver2.zip /data/storage/Webserver2/`<br>
