@@ -94,7 +94,7 @@ Installation von apache2 & nfs-common. nfs-common wird benötigt das man ein NFS
 ![Cloud-Init_Webserver1_packages.png](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/D4/Cloud-Init_Webserver1_packages.png)<br>
 Erstellen der Wireguard Konfiguration<br>
 ![Cloud-Init_Webserver1_write_files.png](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/D4/Cloud-Init_Webserver1_write_files.png)<br>
-Installation von Wireguard und mounten des NFS share für Persistenz.
+Installation von Wireguard und mounten des NFS Share für Persistenz. Da der Share unter /var/www/html gemounted ist nimmt der Webserver die Webseitendaten von NFS Share. 
 ![Cloud-Init_Webserver1_runcmd.png](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/D4/Cloud-Init_Webserver1_runcmd.png)
 
 
