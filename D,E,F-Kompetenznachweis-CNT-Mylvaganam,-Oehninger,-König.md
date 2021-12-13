@@ -97,6 +97,8 @@ Erstellen der Wireguard Konfiguration<br>
 Installation von Wireguard und mounten des NFS share für Persistenz.
 ![Cloud-Init_Webserver1_runcmd.png](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/D4/Cloud-Init_Webserver1_runcmd.png)
 
+
+Die VMs auf Azure und AWS sind von extern nicht erreichbar (Sicherheitsgruppen) sondern nur über das Wireguard VPN.
 ***
 # Kompetenzen E
 
