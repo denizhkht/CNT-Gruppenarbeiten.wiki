@@ -1,7 +1,7 @@
 # Kompetenzen H
 
 ### H1
-**Ich kenne die Open Container Initiative (OCI) | Ich kenne die Technologien hinter Container | IIch kann die Technologien hinter Container mit Beispielen erklären**
+**Ich kenne die Open Container Initiative (OCI) | Ich kenne die Technologien hinter Container | Ich kann die Technologien hinter Container mit Beispielen erklären**
 
 # Kompetenzen I
 
