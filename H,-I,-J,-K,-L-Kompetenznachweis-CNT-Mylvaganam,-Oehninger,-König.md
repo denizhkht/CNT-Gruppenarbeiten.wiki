@@ -18,6 +18,7 @@ Container haben folgende Eigenschaften:
 * Sie sind portierbar --> Fertig mit "Aber bei mir auf dem Rechner lief es doch!"
 * Sie sind leichtgewichtig, d.h. es können dutzende parallel betrieben werden.
 * Sie sind "Cloud-ready"!
+* Container funktionieren nur wenn Sie die gleiche OS Kategorie haben wie das Hostsystem, das heisst das Linux Container nur auf Linux laufen, Windows nur auf Windows etc. Grunsätzlich muss man aber noch sagen das es praktisch nur Linux container gibt, da der Windows Overhead viel zu gross ist.
 
 # Kompetenzen I
 
