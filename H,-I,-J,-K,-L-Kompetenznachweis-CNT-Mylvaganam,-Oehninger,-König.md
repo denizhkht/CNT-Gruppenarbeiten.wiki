@@ -33,6 +33,8 @@ Docker kann unter Ubuntu wiefolgt installiert werden.
 
 `sudo sh get-docker.sh`
 
+Die zwei Befehle laden ein Script von docker.com herunter und führen es dann aus, das untenstehende Bild zeigt das Script genau installiert und macht. (Dry_Run Befehl)
+
 ![Docker Installation](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/I1/docker-installation.png)
 
 ### I2
