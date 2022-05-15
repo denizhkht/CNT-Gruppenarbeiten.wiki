@@ -27,13 +27,20 @@ Container haben folgende Eigenschaften:
 
 Die drei grossen Container Laufzeitumgebungen sind Docker, ContainerD und CRI-O.
 
-
-
 ### I2
 **Ich kenne Container Images | Ich kann eine Container Images erklären | Ich kann Container Images erstellen**
 
+* Container sind die ausgeführten Images
+* Ein Image kann beliebig oft als Container ausgeführt werden
+* Container bzw. deren Inhalte können verändert werden, dazu werden sogenannte Union File Systems verwendet, welche nur die Änderungen zum original Image speichern.
+
 ### I3
 **Ich kenne Container Registries | Ich kann eine Container Registries erklären | Ich kann unterschiedliche Container Registries verwenden**
+
+* In Container Registries werden Images abgelegt und verteilt
+
+Die Standard-Registry ist der Docker Hub, auf dem tausende öffentlich verfügbarer Images zur Verfügung stehen, aber auch "offizielle" Images.
+Viele Organisationen und Firmen nutzen eigene Registries, um kommerzielle oder "private" Images zu hosten, aber auch um den Overhead zu vermeiden, der mit dem Herunterladen von Images über das Internet einhergeht.
 
 # Kompetenzen J
 
