@@ -6,6 +6,15 @@
 Die Open Container Initiative (OCI) ist eine offene Governance-Struktur mit dem ausdrücklichen Zweck, offene Industriestandards für das Container Image Format und Laufzeitumgebungen (Runtime) zu schaffen. Sie enthält derzeit zwei Spezifikationen: die Runtime Specification (runtime-spec) und die Image Specification (image-spec). Die Runtime Specification beschreibt, wie ein "Container (OCI) Image" erstellt und auf die Festplatte entpackt wird.
 Und wie ein "Container (OCI) Image" heruntergeladen, entpackt und aus Container ausgeführt wird. Durch diese Spezifikationen sind alle Container gleich egal ob sie mit Docker, ContainerD oder CRI-O erstellt wurden.
 
+Container haben folgende Eigenschaften:
+
+* Sie teilen sich Ressourcen mit dem Host-Betriebssystem
+* Sie können im Bruchteil einer Sekunde gestartet und gestoppt werden
+* Anwendungen, die in Containern laufen, verursachen wenig bis gar keinen Overhead
+* Sie sind portierbar --> Fertig mit "Aber bei mir auf dem Rechner lief es doch!"
+* Sie sind leichtgewichtig, d.h. es können dutzende parallel betrieben werden.
+* Sie sind "Cloud-ready"!
+
 # Kompetenzen I
 
 ### I1
