@@ -1,16 +1,3 @@
-# CNT Projekt
-
-Wir haben uns überlegt, was wir im Rahmen dieses CNT Cloud Projektes anhand der gegebenen Anforderungen machen könnten, was vielleicht sogar in einem echten Business Case verwendet werden könnte bzw. so nah kommt, damit wir etwas davon mitnehmen können.
-
-Wir haben uns am Beispiel mit einem Webshop bedient und uns überlegt, wie dieser Skalierbar aufgebaut werden kann und haben zumindest einen Teil davon aufgebaut.
-
-Somit haben wir uns entschieden mit den 3 Cloud Plattformen AWS, Azure und unsere eigene konfigurierte Maas im TBZ Lab Netzwerk zu verwenden und eine von uns bereits erstellte Website über einen Reverse Proxy zur Verfügung zu stellen. 
-
-Wir haben einen persistenten NFS Share konfiguriert von welchem wir die Webseiten beziehen. Um davon ein Backup zu machen haben wir Crontab konfiguriert mit einem push Befehl in unser eigenes Repository auf Github.com
-
-
-Hier nun die Dokumentation zu den gegebenen Kompetenzpunkten:
-
 # Kompetenzen H
 
 ### H1
