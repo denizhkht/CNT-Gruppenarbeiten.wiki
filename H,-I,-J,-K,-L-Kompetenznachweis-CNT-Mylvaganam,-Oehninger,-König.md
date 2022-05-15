@@ -27,6 +27,10 @@ Container haben folgende Eigenschaften:
 
 Die drei grossen Container Laufzeitumgebungen sind Docker, ContainerD und CRI-O.
 
+Docker kann unter Ubuntu wiefolgt installiert werden.
+`curl -fsSL https://get.docker.com -o get-docker.sh`
+`sudo sh get-docker.sh`
+
 ![Docker Installation](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/I1/docker-installation.png)
 
 ### I2
