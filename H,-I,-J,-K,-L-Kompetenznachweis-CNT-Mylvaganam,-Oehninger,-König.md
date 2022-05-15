@@ -44,6 +44,15 @@ Die zwei Befehle laden ein Script von docker.com herunter und führen es dann au
 * Ein Image kann beliebig oft als Container ausgeführt werden
 * Container bzw. deren Inhalte können verändert werden, dazu werden sogenannte Union File Systems verwendet, welche nur die Änderungen zum original Image speichern.
 
+
+**Dockerfile:**
+![Dockerfile](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/I2/Dockerfile.png)
+**Build Image**
+![Build Image](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/I2/Build_Image.png)
+**Run Container**
+![Docker Run](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/I2/Run_Image.png)
+**Running Webpage**
+![Running Webpage Image](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/I2/Running_Webpage.png)
 ### I3
 **Ich kenne Container Registries | Ich kann eine Container Registries erklären | Ich kann unterschiedliche Container Registries verwenden**
 
