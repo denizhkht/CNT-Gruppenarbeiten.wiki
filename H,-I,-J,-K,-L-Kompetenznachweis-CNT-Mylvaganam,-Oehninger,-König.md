@@ -27,6 +27,8 @@ Container haben folgende Eigenschaften:
 
 Die drei grossen Container Laufzeitumgebungen sind Docker, ContainerD und CRI-O.
 
+![Docker Installation](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/I1/docker-installation.png)
+
 ### I2
 **Ich kenne Container Images | Ich kann eine Container Images erklären | Ich kann Container Images erstellen**
 
