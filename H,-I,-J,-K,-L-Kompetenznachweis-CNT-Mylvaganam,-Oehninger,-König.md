@@ -25,7 +25,9 @@ Container haben folgende Eigenschaften:
 ### I1
 **Ich kenne Container Laufzeitumgebungen | Ich kann eine Container Laufzeitumgebungen aufsetzen | Ich kann Container Laufzeitumgebungen für verschiedene Anwendungsfälle aufsetzen**
 
-Die drei grossen Container Laufzeitumgebungen sind Docker, ContainerD und CRI-O
+Die drei grossen Container Laufzeitumgebungen sind Docker, ContainerD und CRI-O.
+
+
 
 ### I2
 **Ich kenne Container Images | Ich kann eine Container Images erklären | Ich kann Container Images erstellen**
