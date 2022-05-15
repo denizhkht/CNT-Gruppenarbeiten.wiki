@@ -3,8 +3,10 @@
 ### H1
 **Ich kenne die Open Container Initiative (OCI) | Ich kenne die Technologien hinter Container | Ich kann die Technologien hinter Container mit Beispielen erklären**
 
-Die Open Container Initiative (OCI) ist eine offene Governance-Struktur mit dem ausdrücklichen Zweck, offene Industriestandards für das Container Image Format und Laufzeitumgebungen (Runtime) zu schaffen. Sie enthält derzeit zwei Spezifikationen: die Runtime Specification (runtime-spec) und die Image Specification (image-spec). Die Runtime Specification beschreibt, wie ein "Container (OCI) Image" erstellt und auf die Festplatte entpackt wird.
+**Die Open Container Initiative (OCI)** ist eine offene Governance-Struktur mit dem ausdrücklichen Zweck, offene Industriestandards für das Container Image Format und Laufzeitumgebungen (Runtime) zu schaffen. Sie enthält derzeit zwei Spezifikationen: die Runtime Specification (runtime-spec) und die Image Specification (image-spec). Die Runtime Specification beschreibt, wie ein "Container (OCI) Image" erstellt und auf die Festplatte entpackt wird.
 Und wie ein "Container (OCI) Image" heruntergeladen, entpackt und aus Container ausgeführt wird. Durch diese Spezifikationen sind alle Container gleich egal ob sie mit Docker, ContainerD oder CRI-O erstellt wurden.
+
+**Container Architektur**
 
 ![Virtualisierung vs Container Architektur](https://www.ionos.de/digitalguide/fileadmin/DigitalGuide/Screenshots/DE-virtuelle-maschinen.png)
 
