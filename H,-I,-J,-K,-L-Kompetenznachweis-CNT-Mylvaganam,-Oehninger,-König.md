@@ -73,6 +73,10 @@ Viele Organisationen und Firmen nutzen eigene Registries, um kommerzielle oder "
 ### J1
 **Ich kenne Architekturstyles für die Entwicklung von Container Applikationen | Ich kann Microservices erklären | Ich kann Microservices erstellen**
 
+Es gibt diverse Applikationsarchitekturstyles. Am besten für Container Applikationen eignet sich die Microservice Architektur.
+
+Microservices oder Microservice-Architektur ist ein Ansatz für die Anwendungsentwicklung, bei dem eine große Anwendung aus einer Reihe kleiner modularer Komponenten – Services – zusammengesetzt wird. 
+
 # Kompetenzen K
 
 ### K1
