@@ -122,9 +122,6 @@ ReplicaSet: ReplicaSets bestimmen wieviele Exemplare eines Pods laufen und stell
 
 Deployment: Deployments erweitern ReplicaSets um deklarative Updates (z.B. von Version 1.0 auf 1.1) von Container Images.
 
-Weitere siehe Kubernetes Concepts.
-Unterhaltsame Broschüre mit dem Titel "Phippy Goes to the Zoo – A Kubernetes Story", zeigt in der Form eines Kinderbuches wesentliche Objekte von Kubernetes auf.
-
 # Kompetenzen L
 
 ### L1
