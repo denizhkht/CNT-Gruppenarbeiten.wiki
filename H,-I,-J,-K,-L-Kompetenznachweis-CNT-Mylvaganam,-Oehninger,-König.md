@@ -101,7 +101,10 @@ Hier ein [Link](https://www.cncf.io/certification/software-conformance/) zur Sei
 **Ich kenne Kubernetes Installationsmöglichkeiten | Ich kann Kubernetes installieren | Ich kann einen Kubernetes Cluster installieren**
 
 Man kann Kubernetes sowohl in der Cloud als auch lokal auf diversen Linux-Betriebssystemen installieren.
-Wir haben die Installation mit folgender [Anleitung](https://microk8s.io/docs/getting-started) durchgeführt.
+
+Wir haben die Installation **Microk8s** mit folgender [Anleitung](https://microk8s.io/docs/getting-started) durchgeführt.
+Um High Availability zu garantieren haben wir mehrere Nodes hinzugefügt, siehe [Anleitung](https://microk8s.io/docs/clustering).
+
 
 ### K3
 **Ich kenne Kubernetes Ressourcen | Ich kann Kubernetes Ressourcen erklären | Ich kann Kubernetes Ressourcen deren Einsatzzweck zuordnen**
