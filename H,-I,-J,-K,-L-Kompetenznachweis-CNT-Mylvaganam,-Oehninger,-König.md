@@ -77,6 +77,9 @@ Es gibt diverse Applikationsarchitekturstyles. Am besten für Container Applikat
 
 Microservices oder Microservice-Architektur ist ein Ansatz für die Anwendungsentwicklung, bei dem eine große Anwendung aus einer Reihe kleiner modularer Komponenten – Services – zusammengesetzt wird. 
 
+![microservice_1](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/J1/Asynchron%20Microservices.png)
+![microservice_2](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/J1/Synchron%20Microservices.png)
+
 # Kompetenzen K
 
 ### K1
