@@ -129,3 +129,5 @@ Deployment: Deployments erweitern ReplicaSets um deklarative Updates (z.B. von V
 Continuous Integration (CI) wird ermöglicht durch ein schlaues Versionierungssystem und Ablage auf einer Registry.
 
 Continuous Delivery (CD) kann durch die Deploymentfunktionalität von Kubernetes umgesetzt werden. Mit der Deploymentfunktionalität kann man dank ReplicaSets, Rollingupdates durchführen, wodurch man ohne Downtime neue Versionen einer Applikation bereitstellen kann.
+
+`kubectl set image deployment/my-deployment mycontainer=myimage:1.9.1`
