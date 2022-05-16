@@ -40,7 +40,7 @@ Die zwei Befehle laden ein Script von docker.com herunter und führen es dann au
 ### I2
 **Ich kenne Container Images | Ich kann eine Container Images erklären | Ich kann Container Images erstellen**
 
-Bei der Container-Virtualisierung handelt es sich um die konsequente Weiterentwicklung der VM-Virtualisierung. Anstatt einen virtuellen Computer (Maschine) mit eigenem Betriebssystem zu virtualisieren, umfasst ein Docker-Image in der Regel lediglich eine Anwendung. Dabei kann es sich um eine einzelne Binärdatei handeln oder um einen Verbund mehrerer Software-Komponenten.
+Ein Container-Image ist eine Kopie eines Containers — den Dateien und Komponenten, aus denen eine Anwendung besteht — die zur schnellen Skalierung multipliziert oder bei Bedarf in andere Systeme verschoben werden kann. Container-Images bilden eine Art Vorlage, mit der neue oder vorhandene Apps erstellt und/oder erweitert und skaliert werden können.
 
 **Dockerfile:**
 
@@ -60,10 +60,7 @@ Bei der Container-Virtualisierung handelt es sich um die konsequente Weiterentwi
 ### I3
 **Ich kenne Container Registries | Ich kann eine Container Registries erklären | Ich kann unterschiedliche Container Registries verwenden**
 
-* In Container Registries werden Images abgelegt und verteilt
-
-Die Standard-Registry ist der Docker Hub, auf dem tausende öffentlich verfügbarer Images zur Verfügung stehen, aber auch "offizielle" Images.
-Viele Organisationen und Firmen nutzen eigene Registries, um kommerzielle oder "private" Images zu hosten, aber auch um den Overhead zu vermeiden, der mit dem Herunterladen von Images über das Internet einhergeht.
+Wenn Sie mit Container-Images arbeiten, müssen Sie sie während der Erstellung speichern und/oder darauf zugreifen können. Und genau hier kommt die Container-Registry ins Spiel. Sie fungiert im Wesentlichen als Speicherort für Container-Images und deren Freigabe durch das Hochladen (Pushing) und Herunterladen (Pulling). Wenn das Image zu einem anderen System verschoben wird, kann dort auch die darin enthaltene ursprüngliche Anwendung ausgeführt werden. 
 
 # Kompetenzen J
 
