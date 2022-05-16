@@ -110,7 +110,6 @@ Um High Availability zu garantieren haben wir mehrere Nodes hinzugefügt, siehe 
 
 Kubernetes stellt eine Vielzahl von Ressourcen (Objecten) zur Verfügung. Die wichtigsten sind:
 
-
 Pod - Ein Pod repräsentiert eine Gruppe von Anwendungs-Containern und Volumes,
 die in der gleichen Ausführungsumgebung (gleiche IP, Node) laufen.
 
