@@ -130,4 +130,5 @@ Continuous Integration (CI) wird ermöglicht durch ein schlaues Versionierungssy
 
 Continuous Delivery (CD) kann durch die Deploymentfunktionalität von Kubernetes umgesetzt werden. Mit der Deploymentfunktionalität kann man dank ReplicaSets, Rollingupdates durchführen, wodurch man ohne Downtime neue Versionen einer Applikation bereitstellen kann.
 
+Wen bereits ein Deployment vorhanden ist, kann das Image des Containers mit der Rollingupdatefunktionalität geupdatet werden. Hier zu folgender Befehl:
 `kubectl set image deployment/my-deployment mycontainer=myimage:1.9.1`
