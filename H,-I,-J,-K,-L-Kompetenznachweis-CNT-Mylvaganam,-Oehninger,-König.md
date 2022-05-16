@@ -44,6 +44,8 @@ Ein anderer Anwendungsfall wo Docker verwendet werden kann ist zum Beispiel Kube
 
 Ein Container-Image ist eine Kopie eines Containers — den Dateien und Komponenten, aus denen eine Anwendung besteht — die zur schnellen Skalierung multipliziert oder bei Bedarf in andere Systeme verschoben werden kann. Container-Images bilden eine Art Vorlage, mit der neue oder vorhandene Apps erstellt und/oder erweitert und skaliert werden können.
 
+Mit dem untenstehenden Dockerfile und den Befehlen in den Screenshots haben wir ein Container Image einer Webseite erstellt. 
+
 **Dockerfile:**
 
 ![Dockerfile](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/I2/Dockerfile.png)
