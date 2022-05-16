@@ -97,6 +97,8 @@ Kubernetes ist eine ursprünglich von Google entwickelte Open-Source-Plattform. 
 Es gibt diverse Kubernetes Distributionen wie MicroK8, Openshift, K3S, Minikube und viele weitere.
 Hier ein [Link](https://www.cncf.io/certification/software-conformance/) zur Seite der Cloud Native Computing Foundation welche eine Liste aller zertifizierten Kubernetes Distributionen auflistet.
 
+![KubernetesArchitectur](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/K1/KubernetesArchitectur.png)
+
 ### K2
 **Ich kenne Kubernetes Installationsmöglichkeiten | Ich kann Kubernetes installieren | Ich kann einen Kubernetes Cluster installieren**
 
