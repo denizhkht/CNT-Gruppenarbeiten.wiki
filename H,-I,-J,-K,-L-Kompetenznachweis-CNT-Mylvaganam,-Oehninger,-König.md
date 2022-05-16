@@ -37,6 +37,8 @@ Die zwei Befehle laden ein Script von docker.com herunter und führen es dann au
 
 ![Docker Installation](https://github.com/denizhkht/CNT-Gruppenarbeiten/blob/main/Dokumentation_Screenshots/I1/docker-installation.png)
 
+Ein anderer Anwendungsfall wo Docker verwendet werden kann ist zum Beispiel Kubernetes.
+
 ### I2
 **Ich kenne Container Images | Ich kann eine Container Images erklären | Ich kann Container Images erstellen**
 
