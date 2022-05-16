@@ -92,8 +92,14 @@ Die andere Art Microservices sind die synchrone Microservices. Synchrone Kommuni
 ### K1
 **Ich kenne Kubernetes | Ich kann Kubernetes erklären | Ich kann die Merkmale von Kubernetes erklären**
 
+Kubernetes ist eine ursprünglich von Google entwickelte Open-Source-Plattform. Sie wird heute von der Cloud Native Computing Foundation betreut und weiterentwickelt. Mit Kubernetes lassen sich Container orchestrieren. Die Plattform ermöglicht das automatisierte Einrichten, Bereitstellen, Betreiben, Skalieren und Warten der Container. Sie ist die Basis für viele Cloud-native Anwendungen, die aus Microservices bestehen.
+
+Es gibt diverse Kubernetes Distributionen wie MicroK8, Openshift, K3S, Minikube und viele weitere.
+
 ### K2
 **Ich kenne Kubernetes Installationsmöglichkeiten | Ich kann Kubernetes installieren | Ich kann einen Kubernetes Cluster installieren**
+
+
 
 ### K3
 **Ich kenne Kubernetes Ressourcen | Ich kann Kubernetes Ressourcen erklären | Ich kann Kubernetes Ressourcen deren Einsatzzweck zuordnen**
