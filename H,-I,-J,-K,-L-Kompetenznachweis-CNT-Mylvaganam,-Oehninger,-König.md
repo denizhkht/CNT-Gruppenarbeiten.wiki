@@ -62,6 +62,14 @@ Ein Container-Image ist eine Kopie eines Containers — den Dateien und Komponen
 
 Wenn Sie mit Container-Images arbeiten, müssen Sie sie während der Erstellung speichern und/oder darauf zugreifen können. Und genau hier kommt die Container-Registry ins Spiel. Sie fungiert im Wesentlichen als Speicherort für Container-Images und deren Freigabe durch das Hochladen (Pushing) und Herunterladen (Pulling). Wenn das Image zu einem anderen System verschoben wird, kann dort auch die darin enthaltene ursprüngliche Anwendung ausgeführt werden. 
 
+Standardmässig benutzt Docker hub.docker.io als Registry, es ist aber auch möglich andere Registry zu verwenden indem genau angegeben wird von wo ein Image heruntergeladen werden soll. 
+Zum Beispiel Github:
+
+`$ docker pull ghcr.io/OWNER/IMAGE_NAME`
+
+
+
+
 # Kompetenzen J
 
 ### J1
