@@ -40,10 +40,6 @@ Die zwei Befehle laden ein Script von docker.com herunter und führen es dann au
 ### I2
 **Ich kenne Container Images | Ich kann eine Container Images erklären | Ich kann Container Images erstellen**
 
-* Container sind die ausgeführten Images
-* Ein Image kann beliebig oft als Container ausgeführt werden
-* Container bzw. deren Inhalte können verändert werden, dazu werden sogenannte Union File Systems verwendet, welche nur die Änderungen zum original Image speichern.
-
 Bei der Container-Virtualisierung handelt es sich um die konsequente Weiterentwicklung der VM-Virtualisierung. Anstatt einen virtuellen Computer (Maschine) mit eigenem Betriebssystem zu virtualisieren, umfasst ein Docker-Image in der Regel lediglich eine Anwendung. Dabei kann es sich um eine einzelne Binärdatei handeln oder um einen Verbund mehrerer Software-Komponenten.
 
 **Dockerfile:**
