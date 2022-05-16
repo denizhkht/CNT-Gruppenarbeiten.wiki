@@ -105,9 +105,25 @@ Man kann Kubernetes sowohl in der Cloud als auch lokal auf diversen Linux-Betrie
 Wir haben die Installation **Microk8s** mit folgender [Anleitung](https://microk8s.io/docs/getting-started) durchgeführt.
 Um High Availability zu garantieren haben wir mehrere Nodes hinzugefügt, siehe [Anleitung](https://microk8s.io/docs/clustering).
 
-
 ### K3
 **Ich kenne Kubernetes Ressourcen | Ich kann Kubernetes Ressourcen erklären | Ich kann Kubernetes Ressourcen deren Einsatzzweck zuordnen**
+
+Kubernetes stellt eine Vielzahl von Ressourcen (Objecten) zur Verfügung. Die wichtigsten sind:
+
+
+Pod - Ein Pod repräsentiert eine Gruppe von Anwendungs-Containern und Volumes,
+die in der gleichen Ausführungsumgebung (gleiche IP, Node) laufen.
+
+Service: Ein Service steuert den Zugriff auf einen Pod (IP-Adresse, Port). Während Pods (bzw. Images) ersetzt werden können (z.B. durch Update auf neue Version) bleibt ein Service stabil.
+
+Ingress: Ähnlich einem Reverse Proxy ermöglicht ein Ingress den Zugriff auf einen Service über einen URL.
+
+ReplicaSet: ReplicaSets bestimmen wieviele Exemplare eines Pods laufen und stellen sicher, dass die angeforderte Menge auch verfügbar ist.
+
+Deployment: Deployments erweitern ReplicaSets um deklarative Updates (z.B. von Version 1.0 auf 1.1) von Container Images.
+
+Weitere siehe Kubernetes Concepts.
+Unterhaltsame Broschüre mit dem Titel "Phippy Goes to the Zoo – A Kubernetes Story", zeigt in der Form eines Kinderbuches wesentliche Objekte von Kubernetes auf.
 
 # Kompetenzen L
 
